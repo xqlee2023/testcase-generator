@@ -1,0 +1,5 @@
+interface:
+  display_name: Test Case Generator
+  short_description: Generate functional and API test cases from requirement docs
+    and Swagger specs, outputting Excel, XMind, or pytest automation.
+  default_prompt: Generate test cases using the testcase-generator skill.
